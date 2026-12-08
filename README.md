@@ -23,7 +23,7 @@ LionCourse supplements existing options (Reddit, major-specific group chats) by 
 
 > Search: `COMS4444` → Alice Brown, Bob Smith, Charlie Winters
 
-Reach out with your questions. Replies aren't guaranteed, but you'll know who to ask.
+Reach out with your questions. Replies aren't guaranteed.
 
 ## Privacy
 
